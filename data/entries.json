@@ -7885,5 +7885,37 @@
   "link": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
   "source": "The Guardian",
   "added": "2026-11-29T18:50:16.961Z"
+ },
+ {
+  "id": "australia-s-victoria-state-cancels-propo",
+  "t": "Australia's Victoria state cancels proposed legislation guaranteeing work-from-home rights",
+  "y": 2026,
+  "r": "world",
+  "c": [
+   "eco",
+   "pol",
+   "soc"
+  ],
+  "s": "Following a state election defeat for the Labor government, Victoria's newly sworn-in coalition leadership scrapped plans to legally guarantee flexible remote work options for employees. The proposed laws had faced intense pushback from business leaders and commercial property owners amid soaring central business district office vacancy rates. Melbourne had previously experienced some of the longest pandemic lockdowns globally, cementing widespread remote work habits.",
+  "u": "Illustrates the tension between worker flexibility demands and state efforts to revitalize commercial urban economies.",
+  "link": "https://www.straitstimes.com/asia/australianz/world-first-work-from-home-laws-scrapped-in-australia-after-victoria-state-election",
+  "source": "The Straits Times",
+  "added": "2026-11-30T03:41:12.988Z"
+ },
+ {
+  "id": "thailand-bans-chemical-exports-to-myanma",
+  "t": "Thailand bans chemical exports to Myanmar over rare earths mining pollution",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "env",
+   "hea",
+   "glo"
+  ],
+  "s": "Thailand enacted a total ban on exporting processing chemicals to rare earth mining operations in neighbouring Myanmar after dangerous levels of arsenic were detected in border rivers. The decision followed public health alarms in northern Thai communities and required diplomatic coordination with China, the primary importer of the refined minerals. Elevated industrial runoff from unregulated cross-border mining has severely threatened regional freshwater ecosystems.",
+  "u": "Shows how cross-border environmental degradation forces nations to prioritize ecological security over bilateral trade relationships.",
+  "link": "https://www.straitstimes.com/asia/se-asia/thailand-to-ban-export-of-chemicals-to-myanmar-rare-earth-mines",
+  "source": "The Straits Times",
+  "added": "2026-11-30T03:41:12.988Z"
  }
 ]

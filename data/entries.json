@@ -8043,5 +8043,51 @@
   "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376477/hong-kong-pay-dongjiang-water-yuan-2028-part-currency-hub-drive",
   "source": "South China Morning Post",
   "added": "2026-12-02T08:11:01.129Z"
+ },
+ {
+  "id": "singapore-cyber-security-agency-urges-co",
+  "t": "Singapore Cyber Security Agency urges companies to accelerate post-quantum encryption adoption",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "sci"
+  ],
+  "s": "On 4 December 2026, the Cyber Security Agency of Singapore (CSA) issued an advisory urging local organisations to transition to quantum-safe encryption ahead of national deadlines. While critical infrastructure owners have until 2031 and other organisations until 2035 to make the switch, rapid advances in artificial intelligence have raised concerns that current encryption methods could be compromised earlier than anticipated. However, early migration poses significant technical and operational costs for businesses currently reliant on legacy infrastructure.",
+  "u": "Demonstrates that rapidly advancing technologies can shorten expected policy timelines, forcing regulators and businesses to make costly security adjustments.",
+  "link": "https://www.straitstimes.com/tech/csa-urges-spore-firms-to-adopt-quantum-safe-encryption-ahead-of-deadlines-amid-ai-concerns",
+  "source": "The Straits Times",
+  "added": "2026-12-04T11:15:10.204Z"
+ },
+ {
+  "id": "singapore-introduces-transformation-gran",
+  "t": "Singapore introduces Transformation Grant capping private pre-school fees",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "edu",
+   "eco",
+   "soc"
+  ],
+  "s": "The Early Childhood Development Agency (ECDA) announced on 4 December 2026 that full-day childcare fees at participating private pre-schools will be capped at $1,200 per month starting in mid-2027 and reduced to $600 by 2030. The Transformation Grant supports operators outside the existing anchor and partner operator schemes by helping defray rental and salary costs so they can eventually meet public network standards. However, smaller private operators still face stiff competition from government-supported pre-schools, which operate under stricter curriculum guidelines.",
+  "u": "Shows how state intervention can improve early-childhood affordability while forcing private operators into public-sector benchmarks.",
+  "link": "https://www.straitstimes.com/singapore/community/lower-fees-at-some-private-pre-schools-from-mid-2027-as-new-grant-helps-operators-stay-competitive",
+  "source": "The Straits Times",
+  "added": "2026-12-04T11:15:10.204Z"
+ },
+ {
+  "id": "china-proposes-ethical-rules-requiring-a",
+  "t": "China proposes ethical rules requiring an emotional mode kill switch in humanoid companion robots",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "sci",
+   "eth",
+   "soc"
+  ],
+  "s": "On 3 December 2026, Chinese regulators proposed ethical guidelines for humanoid robots designed to prevent humans from forming unhealthy psychological or emotional dependencies on artificial intelligence. The regulations require manufacturers to install a mandatory switch that cuts off a robot's emotional companion mode when excessive reliance is detected. While intended to preserve genuine human relationships, critics argue such mandates limit the therapeutic potential of robotic companions for isolated or elderly populations.",
+  "u": "Highlights the governance challenges of regulating human-AI interactions as machines become capable of simulating empathy.",
+  "link": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+  "source": "The Guardian",
+  "added": "2026-12-04T11:15:10.204Z"
  }
 ]

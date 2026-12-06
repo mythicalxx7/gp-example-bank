@@ -8168,5 +8168,69 @@
   "link": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
   "source": "The Guardian",
   "added": "2026-12-05T03:47:36.546Z"
+ },
+ {
+  "id": "ocbc-bank-blocks-ai-agents-from-executin",
+  "t": "OCBC Bank blocks AI agents from executing financial transactions on behalf of users",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "sci",
+   "hea",
+   "eth"
+  ],
+  "s": "OCBC Bank blocked third-party artificial intelligence agents such as Meta's Muse from accessing its online and mobile banking platforms to prevent unauthorized automated transactions. The decision followed the introduction of consumer AI agents capable of performing complex real-world actions like booking flights and paying bills. Financial authorities warned that granting autonomous bots access to personal login credentials creates severe cybersecurity, privacy, and legal accountability risks.",
+  "u": "Demonstrates that the rapid integration of autonomous AI agents into daily infrastructure introduces unprecedented security and accountability risks that existing commercial systems are unprepared to handle.",
+  "link": "https://www.straitstimes.com/tech/ocbc-blocks-ai-agents-like-muse-from-transacting-on-users-behalf-other-banks-discourage-use",
+  "source": "The Straits Times",
+  "added": "2026-12-06T03:27:55.461Z"
+ },
+ {
+  "id": "japan-s-first-mayor-to-take-maternity-le",
+  "t": "Japan's first mayor to take maternity leave faces fierce public backlash",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "gen",
+   "pol",
+   "soc"
+  ],
+  "s": "Shoko Kawata, the mayor of Yawata in Kyoto Prefecture, became the first sitting mayor in Japan to take maternity leave, prompting online backlash and public accusations of being irresponsible. The reaction highlighted structural gaps in municipal regulations, which lack formal guidelines or administrative protocols for elected executives to take parental leave. Japan continues to rank low in political gender equality, with women accounting for just four percent of all mayors nationwide.",
+  "u": "Illustrates how deeply ingrained patriarchal expectations and rigid legal frameworks in traditional societies impede female political representation and leadership.",
+  "link": "https://www.straitstimes.com/asia/east-asia/japan-mayors-maternity-leave-exposes-system-flaw-for-women-leaders",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-06T03:27:55.461Z"
+ },
+ {
+  "id": "china-conducts-satellite-launched-anti-m",
+  "t": "China conducts satellite-launched anti-missile test in low-Earth orbit",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "glo",
+   "sci",
+   "pol"
+  ],
+  "s": "China successfully executed a military test in late October 2026 where an orbiting satellite fired a projectile to intercept a target missile launched from Earth. US military officials confirmed the space-based intercept, which Beijing attempted to mask using a simultaneous ground-based missile test. The event represents a technical leap in space combat capabilities, sparking concerns over the militarisation of space and the vulnerability of orbital assets.",
+  "u": "Shows how modern military competition is rapidly weaponising outer space, threatening existing international security frameworks and non-militarisation norms.",
+  "link": "https://www.straitstimes.com/asia/chinas-brazen-weapon-test-lifts-veil-on-space-warfare-us-admiral-says",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-06T03:27:55.461Z"
+ },
+ {
+  "id": "shanghai-court-revokes-mother-s-custody-",
+  "t": "Shanghai court revokes mother's custody over refusal to send child to school",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "edu",
+   "eth",
+   "soc"
+  ],
+  "s": "A court in Shanghai revoked a mother's legal guardianship of her eight-year-old daughter after she confined the child at home, refusing to enroll her in formal schooling to prove a point about alternative home education. After failing to comply with court orders to relinquish the child, the mother was detained by police for 15 days. The case triggered national debate in China over the boundaries between parental rights and state-mandated child welfare obligations.",
+  "u": "Demonstrates the tension between parental autonomy in raising children and the state's authority to enforce mandatory education and child protection.",
+  "link": "https://www.scmp.com/news/people-culture/trending-china/article/3376948/china-mum-locks-girl-home-over-unfriendly-school-set-homeschool-example-humanity",
+  "source": "South China Morning Post",
+  "added": "2026-12-06T03:27:55.461Z"
  }
 ]

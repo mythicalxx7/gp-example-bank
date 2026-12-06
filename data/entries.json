@@ -8232,5 +8232,52 @@
   "link": "https://www.scmp.com/news/people-culture/trending-china/article/3376948/china-mum-locks-girl-home-over-unfriendly-school-set-homeschool-example-humanity",
   "source": "South China Morning Post",
   "added": "2026-12-06T03:27:55.461Z"
+ },
+ {
+  "id": "australia-meta-ban-under-16-social-media",
+  "t": "Australia Meta ban under-16 social media removal milestone",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "med",
+   "pol",
+   "soc"
+  ],
+  "s": "Following Australia's landmark December 2025 legislation banning under-16s from social media, Meta reported in December 2026 that it had removed over 1.5 million accounts across Facebook and Instagram. Despite these removals, Australian regulators criticized tech firms as many teens continued accessing platforms through workarounds, prompting Meta to implement proactive AI enforcement.",
+  "u": "Demonstrates the practical enforceability challenges governments face when attempting to restrict digital access for youth through statutory bans.",
+  "link": "https://www.straitstimes.com/asia/australianz/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-06T18:53:29.362Z"
+ },
+ {
+  "id": "singapore-banks-block-autonomous-ai-agen",
+  "t": "Singapore banks block autonomous AI agents from user accounts",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "sci",
+   "eco",
+   "eth"
+  ],
+  "s": "In late 2026, major banks in Singapore including OCBC blocked third-party autonomous AI agents from accessing their platforms to perform financial transactions on behalf of customers. The Monetary Authority of Singapore cautioned consumers against sharing login credentials with AI bots, citing significant security risks and a lack of accountability frameworks.",
+  "u": "Illustrates how institutional security concerns and regulatory caution can impede the real-world adoption of consumer-facing autonomous technologies.",
+  "link": "https://www.straitstimes.com/tech/ocbc-blocks-ai-agents-like-muse-from-transacting-on-users-behalf-other-banks-discourage-use",
+  "source": "The Straits Times",
+  "added": "2026-12-06T18:53:29.362Z"
+ },
+ {
+  "id": "singapore-prison-service-automatically-a",
+  "t": "Singapore Prison Service automatically alerts social workers about jailed parents",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "soc",
+   "pol"
+  ],
+  "s": "In 2026, Singapore implemented an inter-agency notification process where the Singapore Prison Service automatically alerts social workers when a parent is incarcerated. Official data revealed that around 4,000 children in Singapore have a parent in prison, with 70 percent of affected families already receiving state welfare support.",
+  "u": "Shows how cross-agency data sharing and proactive state intervention can prevent vulnerable families from falling through social safety net gaps.",
+  "link": "https://www.straitstimes.com/singapore/community/4000-children-in-spore-have-a-parent-in-jail-new-process-to-help-families-with-kin-behind-bars",
+  "source": "The Straits Times",
+  "added": "2026-12-06T18:53:29.362Z"
  }
 ]

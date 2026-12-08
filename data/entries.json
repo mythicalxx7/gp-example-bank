@@ -8311,5 +8311,69 @@
   "link": "https://www.scmp.com/news/asia/east-asia/article/3377011/japanese-mayor-derided-over-maternity-leave-calls-out-male-made-fox-rules",
   "source": "South China Morning Post",
   "added": "2026-12-07T03:46:32.946Z"
+ },
+ {
+  "id": "singapore-will-lower-the-legal-alcohol-l",
+  "t": "Singapore will lower the legal alcohol limit for drivers by over half in 2027",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "eth",
+   "hea",
+   "pol"
+  ],
+  "s": "In December 2026, Singapore announced that starting 1 March 2027, the legal driver breath alcohol limit will drop from 35 to 15 micrograms per 100ml, and blood alcohol limit from 80 to 30 milligrams per 100ml. Existing limits had been unchanged since 1985. The reform aims to deter drink-driving, matching stricter international standards in countries like South Korea and Australia.",
+  "u": "Demonstrates how governments balance personal liberties with public safety through preventative regulatory legislation.",
+  "link": "https://www.straitstimes.com/singapore/courts-crime/lower-alcohol-limits-to-curb-drink-driving-will-start-march-1-2027-edwin-tong",
+  "source": "The Straits Times",
+  "added": "2026-12-08T22:01:28.384Z"
+ },
+ {
+  "id": "national-university-of-singapore-launche",
+  "t": "National University of Singapore launches a dedicated nuclear engineering academic program",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "edu",
+   "env",
+   "sci"
+  ],
+  "s": "In late 2026, the National University of Singapore introduced a new undergraduate minor in nuclear engineering to prepare students for technical, economic, and societal aspects of atomic energy. The program launch coincides with Singapore actively studying nuclear power options to diversify its energy grid away from imported natural gas. Alongside this, public initiatives like the Nuclear Learning & Understanding Society (NUCLEUS) were established to educate heartland communities on nuclear safety.",
+  "u": "Shows how national educational institutions realign curricula to support long-term state strategic goals and energy transitions.",
+  "link": "https://www.channelnewsasia.com/singapore/nus-new-minor-nuclear-engineering-future-energy-options-6626596",
+  "source": "CNA Singapore",
+  "added": "2026-12-08T22:01:28.384Z"
+ },
+ {
+  "id": "singapore-joins-global-trial-to-lower-su",
+  "t": "Singapore joins global trial to lower sustainable aviation fuel costs via demand-pooling",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "env",
+   "eco",
+   "glo"
+  ],
+  "s": "In December 2026, the Singapore Sustainable Aviation Fuel Company joined an International Air Transport Association (IATA) global pilot project launching in 2027. The project pools purchasing demand across airlines like Fiji Airways and Malaysia Airlines alongside aircraft manufacturers to absorb market risk and scale production of green jet fuels. High costs and concentrated financial risk among suppliers have previously suppressed market adoption of sustainable aviation fuels.",
+  "u": "Highlights the necessity of international economic cooperation and market-pooling mechanisms to make sustainable green technologies commercially viable.",
+  "link": "https://www.straitstimes.com/singapore/transport/singapore-to-help-support-efforts-to-make-green-jet-fuel-cheaper-with-new-global-trial-project",
+  "source": "The Straits Times",
+  "added": "2026-12-08T22:01:28.384Z"
+ },
+ {
+  "id": "india-partners-with-whatsapp-to-deploy-o",
+  "t": "India partners with WhatsApp to deploy on-device financial scam warnings",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "sci",
+   "med",
+   "eth"
+  ],
+  "s": "In December 2026, the Securities and Exchange Board of India (SEBI) announced a partnership with Meta's WhatsApp to integrate automated scam-alert features into the messaging platform. The system uses local on-device technology to detect suspicious investment content without breaching end-to-end encryption, pausing chats to allow users to verify legitimacy. The initiative follows earlier regulatory efforts requiring Google Play Store to verify and label legitimate financial trading applications.",
+  "u": "Exemplifies how regulatory bodies collaborate with global technology firms to mitigate digital financial crime without compromising user privacy rights.",
+  "link": "https://www.straitstimes.com/asia/south-asia/india-markets-regulator-partners-with-whatsapp-on-scam-alerts",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-08T22:01:28.384Z"
  }
 ]

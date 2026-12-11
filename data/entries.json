@@ -8454,5 +8454,84 @@
   "link": "https://www.straitstimes.com/asia/australianz/australia-hits-tiktok-with-first-fine-over-social-media-ban",
   "source": "The Straits Times (Asia)",
   "added": "2026-12-10T01:03:17.281Z"
+ },
+ {
+  "id": "singapore-national-environment-agency-in",
+  "t": "Singapore National Environment Agency investigates palm oil firms under transboundary haze law",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "env",
+   "eth",
+   "glo"
+  ],
+  "s": "In December 2026, Singapore's National Environment Agency (NEA) issued legal notices and opened investigations against 10 Singapore-listed palm oil plantation companies, including Bumitama Agri and Golden Agri-Resources, under the Transboundary Haze Pollution Act. The probes followed an 18-day period of unhealthy air quality in September and October 2026, the country's worst haze episode in over a decade. The statutory framework, amended to expand investigative powers and increase financial penalties, allows Singapore to prosecute foreign and local entities that cause or contribute to transboundary haze affecting the city-state.",
+  "u": "Demonstrates how extraterritorial legislation and environmental regulation allow small sovereign states to hold multinational corporations accountable for transboundary ecological damage.",
+  "link": "https://www.straitstimes.com/singapore/nea-investigating-bumitama-agri-for-possible-haze-related-offences",
+  "source": "The Straits Times",
+  "added": "2026-12-11T03:45:31.980Z"
+ },
+ {
+  "id": "singapore-land-transport-authority-manda",
+  "t": "Singapore Land Transport Authority mandates differentiated licence plates for electric vehicles",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "sci",
+   "hea",
+   "pol"
+  ],
+  "s": "In December 2026, the Land Transport Authority and the Singapore Civil Defence Force announced that all electric vehicles (EVs) and plug-in hybrid electric vehicles registered from March 2027 must display licence plates featuring white characters on a dark blue background. The mandate responds to the growth of Singapore's EV population, which reached 77,376 passenger cars in October 2026, up from 26,225 in 2024. The visual distinction is designed to allow emergency responders to quickly identify battery-powered vehicles requiring specialised fire-suppression procedures during accidents.",
+  "u": "Illustrates how governments must continuously update administrative and safety infrastructure to adapt to the unexpected operational hazards introduced by green technology adoption.",
+  "link": "https://www.straitstimes.com/singapore/ev-licence-plates-in-singapore-to-feature-white-characters-on-blue-background",
+  "source": "The Straits Times",
+  "added": "2026-12-11T03:45:31.980Z"
+ },
+ {
+  "id": "australia-regulatory-survey-shows-high-u",
+  "t": "Australia regulatory survey shows high underage usage despite social media ban",
+  "y": 2026,
+  "r": "world",
+  "c": [
+   "med",
+   "pol",
+   "sci"
+  ],
+  "s": "Data released by Australia's eSafety Commissioner in December 2026 revealed that 81% of children aged 10 to 15 continued to access age-restricted social platforms, compared to 83.9% before the under-16 social media ban took effect in December 2025. Furthermore, youth usage of platforms like Instagram, TikTok, and Facebook actually increased over the six-month survey window as minors bypassed age-verification controls. In response, the Australian government pledged stricter enforcement actions against tech platforms that fail to prevent underage account creation.",
+  "u": "Shows the limitations of top-down legislative prohibitions when regulating digital platforms, highlighting how technological workarounds often outpace statutory enforcement.",
+  "link": "https://www.straitstimes.com/asia/australianz/more-australian-kids-on-instagram-tiktok-even-after-age-ban",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-11T03:45:31.980Z"
+ },
+ {
+  "id": "new-south-wales-mandates-data-centres-fu",
+  "t": "New South Wales mandates data centres fund renewable power and grid upgrades",
+  "y": 2026,
+  "r": "world",
+  "c": [
+   "env",
+   "sci",
+   "eco"
+  ],
+  "s": "In December 2026, the state government of New South Wales announced rules requiring commercial data centre operators to secure their own renewable energy generation and battery storage, and to pay directly for necessary electrical grid infrastructure upgrades. The measure targets an estimated A$51.4 billion (S$47.5 billion) in planned artificial intelligence and computing infrastructure in the state, after transmission operators warned that Sydney lacked the grid capacity to support incoming industrial power demands. The policy also mandates that facilities reduce their electricity consumption during periods of extreme grid stress.",
+  "u": "Highlights the environmental and infrastructure trade-offs of expanding digital economies, showing how state intervention can prevent tech expansion from imposing costs on public utilities.",
+  "link": "https://www.straitstimes.com/asia/australianz/australias-nsw-to-make-data-centres-bring-renewable-power-pay-grid-costs",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-11T03:45:31.980Z"
+ },
+ {
+  "id": "south-korea-s-parliament-impeaches-supre",
+  "t": "South Korea's Parliament impeaches Supreme Court Chief Justice Jo Hee-de",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "pol",
+   "eth"
+  ],
+  "s": "In December 2026, South Korea's National Assembly voted to impeach Supreme Court Chief Justice Jo Hee-de, marking the first time in the country's modern history that a sitting chief justice has been impeached. The motion, led by the ruling Democratic Party, cited alleged constitutional violations, misuse of judicial administrative powers, and controversial rulings regarding cases originating from former President Yoon Suk Yeol's 2024 martial law declaration. The impeachment suspends Jo from office pending a formal trial by the Constitutional Court.",
+  "u": "Serves as an example of severe political polarisation straining the separation of powers and threatening the perceived impartiality of the judiciary.",
+  "link": "https://www.straitstimes.com/asia/east-asia/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-11T03:45:31.980Z"
  }
 ]

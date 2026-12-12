@@ -8596,5 +8596,68 @@
   "link": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
   "source": "The Guardian",
   "added": "2026-12-12T03:38:26.011Z"
+ },
+ {
+  "id": "singapore-launches-its-largest-robotics-",
+  "t": "Singapore launches its largest robotics testbed in Punggol Digital District",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "sci",
+   "eco",
+   "soc"
+  ],
+  "s": "Singapore officially opened the Punggol Digital District in December 2026, establishing a 52-hectare 'Robot Precinct' featuring over 50 autonomous robots operating in real-world public spaces for security patrol, cleaning, and navigation support. Built with standardized safety and data protocols, the precinct seeks to automate repetitive physical tasks across commercial hubs, residential estates, and educational campuses. While the initiative addresses acute labor shortages stemming from an aging workforce, it requires extensive public surveillance infrastructure and multi-sector digital coordination.",
+  "u": "Illustrates how governments leverage urban planning and automation to mitigate structural labor shortages in rapidly aging societies.",
+  "link": "https://www.straitstimes.com/tech/over-50-robots-to-patrol-clean-and-guide-in-punggols-new-robot-precinct-from-early-2027",
+  "source": "The Straits Times",
+  "added": "2026-12-12T11:57:43.904Z"
+ },
+ {
+  "id": "malaysia-opens-its-flagship-china-backed",
+  "t": "Malaysia opens its flagship China-backed East Coast Rail Link",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "glo",
+   "eco",
+   "pol"
+  ],
+  "s": "Malaysia launched initial operations on its 655-kilometer East Coast Rail Link (ECRL) in December 2026, completing the flagship project under China's Belt and Road Initiative after years of renegotiations and cost adjustments. Connecting Malaysia's less developed east coast to its industrial west coast, the project created over 20,000 local jobs and trained 5,000 railway technicians. However, critics highlight Malaysia's long-term sovereign debt liabilities and the geopolitical leverage Beijing gains by financing critical national infrastructure.",
+  "u": "Shows how developing nations balance the transformative economic potential of foreign infrastructure investment against risks of debt dependence and geopolitical asymmetry.",
+  "link": "https://www.straitstimes.com/asia/se-asia/malaysias-new-china-financed-railway-east-coast-rail-link-launches-maiden-journey",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-12T11:57:43.904Z"
+ },
+ {
+  "id": "canada-establishes-its-first-dedicated-f",
+  "t": "Canada establishes its first dedicated foreign intelligence service",
+  "y": 2026,
+  "r": "world",
+  "c": [
+   "pol",
+   "glo"
+  ],
+  "s": "In December 2026, Prime Minister Mark Carney announced that Canada is establishing its first dedicated foreign spy agency, ending its status as the only G7 nation lacking an independent foreign intelligence gathering service. Historically dependent on Five Eyes allies like the United States and the United Kingdom for overseas security data, Ottawa designed the agency to enhance national strategic autonomy amid shifting global alliances. Conversely, privacy advocates expressed concern over accountability mechanisms and potential diplomatic fallout from foreign covert intelligence operations.",
+  "u": "Illustrates how changing geopolitical alliances compel middle powers to build independent intelligence capabilities rather than relying on traditional security partners.",
+  "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC World",
+  "added": "2026-12-12T11:57:43.904Z"
+ },
+ {
+  "id": "australian-researchers-develop-machine-r",
+  "t": "Australian researchers develop machine-resistant font to counter AI scraping",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "sci",
+   "med",
+   "art"
+  ],
+  "s": "Researchers at RMIT University in Melbourne launched 'Sans AI' in December 2026, a typeface engineered to remain readable to human visual perception while appearing as randomized gibberish to automated artificial intelligence Web scrapers. Available as a free browser extension, the font replaces standard characters with unique underlying code snippets to protect journalists, authors, and content creators from unauthorized text scraping. However, technology analysts note that machine-vision algorithms and evolving optical character recognition models may eventually bypass such technical countermeasures.",
+  "u": "Demonstrates the technical counter-strategies created by human content creators to protect intellectual property from unauthorized harvesting by generative AI models.",
+  "link": "https://www.straitstimes.com/asia/australianz/australian-researchers-create-font-to-frustrate-ai-bots",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-12T11:57:43.904Z"
  }
 ]

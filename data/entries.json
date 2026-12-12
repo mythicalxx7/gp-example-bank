@@ -8533,5 +8533,68 @@
   "link": "https://www.straitstimes.com/asia/east-asia/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases",
   "source": "The Straits Times (Asia)",
   "added": "2026-12-11T03:45:31.980Z"
+ },
+ {
+  "id": "singapore-will-mandate-12-days-of-paid-a",
+  "t": "Singapore will mandate 12 days of paid annual childcare leave starting from 2028",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "soc",
+   "gen",
+   "eco"
+  ],
+  "s": "The Singapore government announced that paid annual childcare leave for working parents of children aged 12 and below will increase to up to 12 days by 2028, up from the previous cap of six days. The state will fully fund the leave scheme and reimburse employers up to $500 per day. While business groups welcomed the full state subsidy, some parents expressed frustration over the phased implementation timeline.",
+  "u": "Demonstrates how governments balance pro-family welfare measures against the operational constraints of businesses in aging societies.",
+  "link": "https://www.straitstimes.com/singapore/parenting-education/enhanced-childcare-leave-to-be-mandatory-from-jan-2028-public-service-to-implement-it-from-july-2027",
+  "source": "The Straits Times",
+  "added": "2026-12-12T03:38:26.011Z"
+ },
+ {
+  "id": "cyberattack-on-changi-airport-group-expo",
+  "t": "Cyberattack on Changi Airport Group exposes passport data of 1.7 million passengers",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "sci",
+   "med",
+   "pol"
+  ],
+  "s": "Changi Airport Group reported a major cybersecurity breach involving unauthorized access to a cloud-based support system containing 1.7 million flight booking records and passport details. Critical operational and financial systems remained uncompromised, allowing airport operations to run without disruption. The incident prompted investigations by the Personal Data Protection Commission and the Cyber Security Agency of Singapore.",
+  "u": "Illustrates the vulnerabilities of critical national infrastructure when relying on third-party cloud systems for data management.",
+  "link": "https://www.straitstimes.com/singapore/changi-airport-group-probing-cyberattack-passport-info-of-1-7m-passengers-exposed",
+  "source": "The Straits Times",
+  "added": "2026-12-12T03:38:26.011Z"
+ },
+ {
+  "id": "japan-enacts-law-restricting-land-acquis",
+  "t": "Japan enacts law restricting land acquisitions near security-sensitive military sites",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "pol",
+   "glo",
+   "eth"
+  ],
+  "s": "Japan's parliament passed legal revisions creating a permit system for real estate transactions within one kilometre of military facilities and on remote border islands. The legislation generally bars foreign governments and military-linked entities from purchasing land in these designated zones. Civil liberties advocates raised concerns over potential infringements on private property rights and screening transparency.",
+  "u": "Shows how national security imperatives can override traditional free-market real estate protections and personal property rights.",
+  "link": "https://www.straitstimes.com/asia/east-asia/japan-enacts-tougher-rules-on-acquiring-land-in-sensitive-areas",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-12T03:38:26.011Z"
+ },
+ {
+  "id": "canada-establishes-its-first-foreign-int",
+  "t": "Canada establishes its first foreign intelligence agency to enhance national security autonomy",
+  "y": 2026,
+  "r": "world",
+  "c": [
+   "pol",
+   "glo"
+  ],
+  "s": "Canada announced the creation of its first dedicated foreign intelligence service, departing from its historical reliance on intelligence sharing from Five Eyes partners. Prime Minister Mark Carney stated that the agency would give Canada greater strategic autonomy in assessing global security threats independently. The move marks a shift away from sole reliance on American intelligence gathering.",
+  "u": "Highlights how middle powers seek strategic independence by reducing intelligence dependence on major foreign allies.",
+  "link": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+  "source": "The Guardian",
+  "added": "2026-12-12T03:38:26.011Z"
  }
 ]

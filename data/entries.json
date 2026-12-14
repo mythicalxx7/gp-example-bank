@@ -8690,5 +8690,69 @@
   "link": null,
   "source": null,
   "added": "2026-12-13T09:45:38.099Z"
+ },
+ {
+  "id": "malaysia-experiences-a-national-exam-pap",
+  "t": "Malaysia experiences a national exam paper leak affecting over 420,000 secondary students",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "edu",
+   "eth",
+   "pol"
+  ],
+  "s": "More than 420,000 candidates for Malaysia's national Sijil Pelajaran Malaysia (SPM) school-leaving examinations were forced to resit five of eight papers following a security breach traced to a secure storage room in Perak. Investigators identified the source through unique security barcodes on leaked papers, resulting in criminal charges against three teachers acting as trusted examination supervisors.",
+  "u": "Illustrates how structural corruption and human failure within public institutions can systemic failure that penalises millions of citizens.",
+  "link": "https://www.straitstimes.com/asia/se-asia/malaysias-2026-spm-leak-isnt-the-first-a-look-back-at-major-exam-security-breaches-since-1974",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-14T02:07:13.430Z"
+ },
+ {
+  "id": "hong-kong-prepares-to-mandate-post-quant",
+  "t": "Hong Kong prepares to mandate post-quantum cryptography to withstand AI cybersecurity risks",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "sci",
+   "pol",
+   "hea"
+  ],
+  "s": "The Hong Kong government instructed all public agencies and departments to audit their encrypted assets in preparation for adopting post-quantum cryptography (PQC) standards. The directive responded to an escalation in automated, AI-driven cyberattacks targeting high-profile local databases, including insurance and educational institutions.",
+  "u": "Highlights the necessity for state interventions to proactively overhaul cybersecurity infrastructure before next-generation quantum computing invalidates current data protection norms.",
+  "link": "https://www.scmp.com/news/hong-kong/society/article/3377884/hong-kong-weighs-move-post-quantum-cryptography-amid-ai-cyberthreat",
+  "source": "South China Morning Post",
+  "added": "2026-12-14T02:07:13.430Z"
+ },
+ {
+  "id": "singapore-launches-its-first-central-pro",
+  "t": "Singapore launches its first Central Provident Fund housing scheme to achieve universal home ownership",
+  "y": 1968,
+  "r": "sg",
+  "c": [
+   "soc",
+   "eco",
+   "pol"
+  ],
+  "s": "In 1968, Singapore allowed citizens to use their compulsory Central Provident Fund (CPF) savings for downpayments and monthly mortgage instalments on public Housing & Development Board (HDB) flats. The initiative transformed a mandatory retirement savings scheme into a vehicle for property ownership, driving public housing occupancy past 80% by the late 20th century.",
+  "u": "Shows how state-directed forced savings can be leveraged to achieve social stability and asset ownership across a population.",
+  "link": null,
+  "source": null,
+  "added": "2026-12-14T02:07:13.430Z"
+ },
+ {
+  "id": "singapore-institutes-the-ethnic-integrat",
+  "t": "Singapore institutes the Ethnic Integration Policy to enforce social mixing in public housing",
+  "y": 1989,
+  "r": "sg",
+  "c": [
+   "soc",
+   "pol",
+   "eth"
+  ],
+  "s": "Singapore implemented the Ethnic Integration Policy (EIP) in 1989, setting strict demographic caps for Chinese, Malay, Indian, and other ethnic groups in every HDB block and neighbourhood. Designed to prevent the formation of ethnic enclaves, the policy dictates the buying and selling of public housing based on race.",
+  "u": "Demonstrates the necessity of heavy-handed state intervention in preventing voluntary racial segregation, even at the cost of individual property transaction freedoms.",
+  "link": null,
+  "source": null,
+  "added": "2026-12-14T02:07:13.430Z"
  }
 ]

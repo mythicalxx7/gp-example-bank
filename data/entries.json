@@ -8828,5 +8828,65 @@
   "link": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
   "source": "The Guardian",
   "added": "2026-12-16T04:50:35.680Z"
+ },
+ {
+  "id": "singapore-foster-parents-granted-direct-",
+  "t": "Singapore foster parents granted direct access to foster children's public health records",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "soc",
+   "hea"
+  ],
+  "s": "The Ministry of Social and Family Development granted foster parents direct access to manage their foster children's medical appointments and records via the national HealthHub portal. Previously, digital access to health accounts was restricted to biological parents, causing logistical bottlenecks and missed appointments. The access automatically terminates once a foster placement ends.",
+  "u": "Demonstrates how public institutions can modernize administrative frameworks to support non-traditional family structures.",
+  "link": "https://www.straitstimes.com/singapore/community/foster-parents-get-healthhub-access-for-childrens-appointments-parents-gateway-to-follow-in-q1-2027",
+  "source": "The Straits Times",
+  "added": "2026-12-16T09:57:27.745Z"
+ },
+ {
+  "id": "singapore-expands-islamic-thought-leader",
+  "t": "Singapore expands Islamic thought leadership through global fatwa contributions",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "rel",
+   "sci"
+  ],
+  "s": "Singapore's Fatwa Committee issued early religious guidance on emerging global issues, including issuing the world's first Islamic religious ruling on cultivated meat. Acting Minister-in-charge of Muslim Affairs Zaqy Mohamad highlighted that Singapore's compact, advanced city-state context allows it to pioneer guidance for minority Muslim communities navigating novel technologies like artificial intelligence and bioethics.",
+  "u": "Illustrates how religious institutions can proactively adapt traditional theological frameworks to keep pace with modern technological advancements.",
+  "link": "https://www.straitstimes.com/singapore/politics/spores-religious-guidance-on-modern-challenges-can-be-a-contribution-to-islamic-world-says-zaqy",
+  "source": "The Straits Times",
+  "added": "2026-12-16T09:57:27.745Z"
+ },
+ {
+  "id": "south-korea-uses-ai-and-automation-to-of",
+  "t": "South Korea uses AI and automation to offset shrinking military forces",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "sci",
+   "pol"
+  ],
+  "s": "South Korea announced plans to deploy artificial intelligence and robotics along its border with North Korea to offset demographic declines in military-aged youth. The armed forces aim to reduce personnel stationed at frontline outposts from 22,000 to approximately 6,000 by 2040 by delegating surveillance and patrol tasks to automated systems.",
+  "u": "Shows how states are forced to rely on technological automation to maintain national security in response to severe demographic crises.",
+  "link": "https://www.channelnewsasia.com/east-asia/south-korea-ai-robots-guard-border-6719201",
+  "source": "CNA Asia",
+  "added": "2026-12-16T09:57:27.745Z"
+ },
+ {
+  "id": "new-zealand-charges-mine-executive-sixte",
+  "t": "New Zealand charges mine executive sixteen years after Pike River disaster",
+  "y": 2026,
+  "r": "world",
+  "c": [
+   "eth",
+   "eco"
+  ],
+  "s": "New Zealand police filed 29 counts of manslaughter against a former mining executive following an overseas arrest linked to the 2010 Pike River mine disaster. A methane gas explosion in November 2010 killed 29 miners, leading to a decade-long legal fight by victims' families after initial health and safety warnings had been ignored by corporate leadership.",
+  "u": "Demonstrates that corporate negligence resulting in workplace fatalities can lead to long-term criminal accountability despite decades of delays.",
+  "link": "https://www.straitstimes.com/asia/australianz/man-faces-29-manslaughter-charges-over-2010-new-zealand-mining-disaster",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-16T09:57:27.745Z"
  }
 ]

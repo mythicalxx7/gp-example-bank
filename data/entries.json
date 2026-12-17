@@ -8888,5 +8888,68 @@
   "link": "https://www.straitstimes.com/asia/australianz/man-faces-29-manslaughter-charges-over-2010-new-zealand-mining-disaster",
   "source": "The Straits Times (Asia)",
   "added": "2026-12-16T09:57:27.745Z"
+ },
+ {
+  "id": "singapore-police-force-collaborates-with",
+  "t": "Singapore Police Force collaborates with tech firms to dismantle international scam networks",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "med",
+   "pol",
+   "eth"
+  ],
+  "s": "During an international joint operation in December 2026, Meta removed over 245,000 social media accounts linked to criminal scam centres operating primarily out of Myanmar. Intelligence provided by the Singapore Police Force directly led to the shutdown of more than 21,700 accounts targeting victims with investment and malware scams. The multilateral operation brought together global tech firms including Microsoft and LinkedIn alongside law enforcement agencies from over a dozen nations.",
+  "u": "Illustrates that countering borderless digital crime and cyber-fraud requires cross-sector collaboration between state law enforcement agencies and private technology monopolies.",
+  "link": "https://www.straitstimes.com/singapore/meta-shuts-down-245000-suspected-scam-accounts-with-help-from-singapore-police-in-global-operation",
+  "source": "The Straits Times",
+  "added": "2026-12-17T02:46:36.760Z"
+ },
+ {
+  "id": "singapore-court-strikes-off-senior-lawye",
+  "t": "Singapore court strikes off senior lawyer over unmanaged conflict of interest",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "eth",
+   "pol"
+  ],
+  "s": "On 23 October 2026, Singapore's Court of Three Judges disbarred veteran lawyer Jason Dendroff for severe professional misconduct. Dendroff had continued representing a client after failing to supervise a senior employee who misappropriated $225,000 of the client's money, prioritizing his own financial interests over legal ethics by attempting to hide the conflict. The court ruled that failing to disclose conflicts of interest and seek informed consent undermines public trust in the legal institution.",
+  "u": "Shows that regulatory bodies must enforce severe punitive measures on professionals to maintain public integrity and moral accountability within self-regulating professions.",
+  "link": "https://www.straitstimes.com/singapore/courts-crime/lawyer-struck-off-for-flouting-conflict-rules-after-employee-embezzles-225k-from-client",
+  "source": "The Straits Times",
+  "added": "2026-12-17T02:46:36.760Z"
+ },
+ {
+  "id": "south-korean-citizen-uses-ai-to-win-civi",
+  "t": "South Korean citizen uses AI to win civil court medical claim",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "sci",
+   "eth",
+   "eco"
+  ],
+  "s": "In December 2026, the Incheon District Court in South Korea ordered a major insurance company to pay 4.88 million won in denied health benefits to a patient for therapeutic surgery. Representing his wife without hiring a lawyer, the plaintiff's husband successfully used ChatGPT to navigate court procedures, draft filings, and mount legal arguments to avoid prohibitive legal fees. The ruling affirmed that contractual exclusions for cosmetic procedures cannot be applied to medically necessary surgeries.",
+  "u": "Highlights how artificial intelligence can democratise access to legal justice by reducing financial barriers for ordinary citizens facing resource-rich institutional opponents.",
+  "link": "https://www.straitstimes.com/asia/east-asia/no-lawyer-just-chatgpt-korean-woman-beats-insurance-giant-in-court",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-17T02:46:36.760Z"
+ },
+ {
+  "id": "japanese-court-sentences-ringleader-of-c",
+  "t": "Japanese court sentences ringleader of cyber-orchestrated robbery gang to death",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "eth",
+   "med",
+   "soc"
+  ],
+  "s": "In December 2026, a Japanese court sentenced Yuki Watanabe to death for orchestrating a series of violent home robberies across Japan that resulted in a victim's murder. Operating remotely from abroad, Watanabe recruited temporary accomplices via encrypted social media channels to commit the break-ins. This judgment marked the first time a Japanese court handed down a capital sentence to a remote mastermind of a decentralized crime network who was not physically present at the crime scene.",
+  "u": "Demonstrates how judicial frameworks are adapting capital punishment and accountability doctrines to penalise criminal masterminds who exploit digital anonymity to commit physical crimes.",
+  "link": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
+  "source": "The Guardian",
+  "added": "2026-12-17T02:46:36.760Z"
  }
 ]

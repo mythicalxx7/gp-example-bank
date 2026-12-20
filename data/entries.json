@@ -9012,5 +9012,85 @@
   "link": "https://www.scmp.com/news/world/europe/article/3378530/france-scraps-notion-marital-duty-have-sex",
   "source": "South China Morning Post",
   "added": "2026-12-18T01:44:45.345Z"
+ },
+ {
+  "id": "singapore-prepares-for-2027-un-assessmen",
+  "t": "Singapore prepares for 2027 UN assessment of its nuclear energy deployment capabilities",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "env",
+   "sci",
+   "pol"
+  ],
+  "s": "Singapore appointed a second panel of 18 independent international experts and corporate advisors to guide government evaluations ahead of a 2027 International Atomic Energy Agency assessment. The land-scarce city-state has not yet committed to adopting nuclear power, but aims to build technical and regulatory capabilities as neighboring Southeast Asian nations advance their own nuclear power plans. The initiative follows the creation of a dedicated nuclear engineering academic program at the National University of Singapore.",
+  "u": "Demonstrates how small, resource-constrained nations must proactively build technical oversight capabilities long before committing to high-risk technologies.",
+  "link": "https://www.straitstimes.com/singapore/environment/spore-appoints-more-experts-including-ex-directors-of-un-atomic-agency-before-2027-nuclear-review",
+  "source": "The Straits Times",
+  "added": "2026-12-20T15:50:48.418Z"
+ },
+ {
+  "id": "singapore-communicable-diseases-agency-d",
+  "t": "Singapore Communicable Diseases Agency deploys AI ensemble model for four-week epidemic forecasting",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "hea",
+   "sci",
+   "pol"
+  ],
+  "s": "Singapore's newly established Communicable Diseases Agency launched a disease forecasting hub that combines statistical models with deep learning to predict influenza and Covid-19 infection waves up to four weeks in advance. The system integrates machine learning algorithms to give health authorities early warning to allocate hospital beds and medical supplies. Public health officials emphasised that predictive outputs must be interpreted with caution alongside traditional surveillance data due to unpredictable human behavior.",
+  "u": "Illustrates how predictive artificial intelligence is transforming public health management from reactive treatment to proactive institutional planning.",
+  "link": "https://www.straitstimes.com/singapore/health/how-disease-forecasting-is-helping-singapore-stay-ahead-of-flu-and-covid-19",
+  "source": "The Straits Times",
+  "added": "2026-12-20T15:50:48.418Z"
+ },
+ {
+  "id": "malaysia-imposes-temporary-national-dail",
+  "t": "Malaysia imposes temporary national daily digital banking transfer caps following elevated cyberthreat warnings",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "sci",
+   "eco",
+   "pol"
+  ],
+  "s": "Bank Negara Malaysia and commercial banking associations instituted a nationwide 10,000 ringgit transaction cap across digital payment platforms, including DuitNow and instant ATM transfers. The emergency measure was enacted after the National Security Council raised the country's national cyberthreat level to alert amid targeted attacks on international and domestic infrastructure. Business associations warned that the blanket cap severely disrupted small and medium enterprise operations during year-end financial settlements.",
+  "u": "Highlights how systemic cybersecurity vulnerabilities force governments to compromise economic convenience and digital integration to protect critical financial infrastructure.",
+  "link": "https://www.straitstimes.com/asia/se-asia/malaysias-rm10000-transaction-cap-could-disrupt-businesses-especially-smes-say-industry-players",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-20T15:50:48.418Z"
+ },
+ {
+  "id": "china-cancels-major-film-releases-follow",
+  "t": "China cancels major film releases following foreign creative references to the Dalai Lama",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "med",
+   "art",
+   "pol"
+  ],
+  "s": "Chinese film regulators cancelled all domestic premieres and early screenings of the Hollywood blockbuster Dune: Part Three after the film's costume designer publicly stated that a character's robes were inspired by attire worn by the Dalai Lama. State authorities declared that referencing the exiled Tibetan spiritual leader crossed an unacceptable political red line. The decision forced foreign production companies to navigate strict political compliance measures to retain access to China's lucrative commercial media market.",
+  "u": "Shows how authoritarian states leverage market access to enforce cultural censorship and political compliance on foreign creative industries.",
+  "link": "https://www.straitstimes.com/asia/china-cancels-premiere-early-screenings-of-dune-part-three-over-reported-dalai-lama-link",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-20T15:50:48.418Z"
+ },
+ {
+  "id": "kenya-s-indigenous-ogiek-community-accus",
+  "t": "Kenya's Indigenous Ogiek community accuses international researchers of exploiting traditional ecological knowledge",
+  "y": 2026,
+  "r": "world",
+  "c": [
+   "eth",
+   "sci",
+   "soc"
+  ],
+  "s": "Leaders of the Indigenous Ogiek minority in Kenya formally condemned international academic researchers for publishing scientific findings on self-medicating wildlife using forest plants without securing prior informed consent from the community. The Ogiek stated that scientists repackaged ancestral ecological knowledge that elders had safeguarded for generations and published it under foreign institutional names. The dispute highlights growing friction over biopiracy and intellectual property rights concerning Indigenous knowledge systems.",
+  "u": "Exposes how conventional academic research can perpetuate neo-colonial exploitation by appropriating Indigenous ecological knowledge without equitable compensation or recognition.",
+  "link": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+  "source": "The Guardian",
+  "added": "2026-12-20T15:50:48.418Z"
  }
 ]

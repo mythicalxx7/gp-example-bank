@@ -9092,5 +9092,68 @@
   "link": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
   "source": "The Guardian",
   "added": "2026-12-20T15:50:48.418Z"
+ },
+ {
+  "id": "singapore-revises-carbon-forecast-antici",
+  "t": "Singapore revises carbon forecast anticipating rising emissions until 2035 due to global headwinds",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "env",
+   "pol",
+   "eco"
+  ],
+  "s": "In a UN report, Singapore revised its carbon emissions trajectory, forecasting emissions to peak near 72 million tonnes in 2035 rather than its previous 2028 target of 64 million tonnes. The government attributed the delay to global supply chain and diplomatic hurdles in securing cross-border carbon capture and clean electricity imports. To meet its Paris Agreement commitments of 45-50 million tonnes by 2035, Singapore plans to rely heavily on international carbon credit purchases.",
+  "u": "Demonstrates that small, resource-constrained nations face systemic geographic limits in decarbonising their domestic economies without foreign cooperation.",
+  "link": "https://www.straitstimes.com/singapore/environment/spore-emissions-to-continue-climbing-past-2028-target-due-to-global-headwinds-for-climate-action",
+  "source": "The Straits Times",
+  "added": "2026-12-21T19:55:00.585Z"
+ },
+ {
+  "id": "singapore-opens-broad-corporate-investig",
+  "t": "Singapore opens broad corporate investigation into local semiconductor firms over illegal AI chip exports",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "pol",
+   "sci",
+   "eth"
+  ],
+  "s": "The Ministry of Finance appointed a corporate inspector under the Companies Act to investigate Megaspeed and three other local firms accused of illicitly rerouting restricted Nvidia AI semiconductors to China. Senior Minister K. Shanmugam stated that Singapore is prepared to introduce stricter laws to protect its global reputation as a trusted business hub. The saga highlights the difficulty third-party commercial hubs face in preventing international corporate entities from exploiting local commercial infrastructure to bypass foreign trade sanctions.",
+  "u": "Illustrates how global technological rivalries pressure neutral trade hubs to tighten domestic oversight and enforcement.",
+  "link": "https://www.straitstimes.com/singapore/inspector-to-be-appointed-to-investigate-megaspeed-related-companies-spore-says",
+  "source": "The Straits Times",
+  "added": "2026-12-21T19:55:00.585Z"
+ },
+ {
+  "id": "south-korean-university-students-revive-",
+  "t": "South Korean university students revive handwritten posters to protest Supreme Court Chief Justice impeachment",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "pol",
+   "soc",
+   "med"
+  ],
+  "s": "Student councils across more than 30 South Korean universities deployed traditional handwritten physical posters, known as daejabo, to condemn the parliamentary impeachment of Chief Justice Jo Hee-de. Despite the dominance of digital social media, students selected handwritten notices to signal personal authenticity and emotional gravity during political demonstrations. The physical posters were subsequently photographed and circulated online, bridging analog political protest traditions with modern viral communications.",
+  "u": "Shows that traditional physical media can retain unique credibility and authenticity in a digital political space.",
+  "link": "https://www.straitstimes.com/asia/east-asia/forget-hashtags-south-koreas-students-protest-with-pen-and-paper",
+  "source": "The Straits Times",
+  "added": "2026-12-21T19:55:00.585Z"
+ },
+ {
+  "id": "singapore-public-transport-operators-tri",
+  "t": "Singapore public transport operators trial non-verbal picture communication boards for passengers with disabilities",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "soc",
+   "hea"
+  ],
+  "s": "Tower Transit Singapore and Thye Hua Kwan Moral Charities launched a six-month pilot introducing dual-language picture communication boards at bus interchanges and select routes. The visual tools enable non-verbal commuters, including individuals with autism, stroke-induced aphasia, or intellectual disabilities, to point to visual icons to navigate transport networks independently. Frontline staff were previously forced to rely on handwritten notes or gestures, which proved ineffective for passengers with limited literacy.",
+  "u": "Demonstrates how low-tech universal design interventions can improve public infrastructure accessibility for marginalized groups.",
+  "link": "https://www.straitstimes.com/singapore/transport/tower-transit-trials-picture-boards-for-communication-with-bus-commuters-with-disabilities",
+  "source": "The Straits Times",
+  "added": "2026-12-21T19:55:00.585Z"
  }
 ]

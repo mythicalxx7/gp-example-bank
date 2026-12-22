@@ -9155,5 +9155,52 @@
   "link": "https://www.straitstimes.com/singapore/transport/tower-transit-trials-picture-boards-for-communication-with-bus-commuters-with-disabilities",
   "source": "The Straits Times",
   "added": "2026-12-21T19:55:00.585Z"
+ },
+ {
+  "id": "singapore-traditional-chinese-medicine-p",
+  "t": "Singapore Traditional Chinese Medicine Practitioners Board bans unsafe high-risk acupuncture methods",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "hea",
+   "eth",
+   "pol"
+  ],
+  "s": "Singapore's Traditional Chinese Medicine Practitioners Board, a statutory body under the Ministry of Health, issued a regulatory advisory banning high-risk treatment methods such as red-hot needles, liquid-injecting hollow needles, and direct-skin moxibustion. The regulatory update came after the board received 35 formal public complaints between 2016 and late 2024, with more than half involving invasive acupuncture or heat procedures. The new framework establishes enforceable clinical boundaries for alternative medicine practitioners operating in the country.",
+  "u": "Illustrates the necessity of state intervention and statutory regulation to ensure patient safety and professional standards within traditional or alternative healthcare practices.",
+  "link": "https://www.straitstimes.com/singapore/health/new-advisory-clarifies-which-acupuncture-and-moxibustion-treatments-are-allowed",
+  "source": "The Straits Times",
+  "added": "2026-12-22T03:29:11.148Z"
+ },
+ {
+  "id": "us-congress-passes-export-control-law-re",
+  "t": "US Congress passes export control law restricting global artificial intelligence chip shipments",
+  "y": 2026,
+  "r": "world",
+  "c": [
+   "sci",
+   "glo",
+   "pol"
+  ],
+  "s": "The United States Congress overwhelmingly passed the Export Controls Modernisation Act of 2026, establishing strict legislative oversight over the distribution of advanced artificial intelligence semiconductors. The law mandates enhanced tracking of high-end graphics processing units and penalises foreign intermediaries suspected of diverting restricted technology to embargoed nations. The bipartisan legislation was introduced following high-profile corporate scandals and regulatory loopholes involving international technology distributors routing supply chains through third-party hubs.",
+  "u": "Shows how national security concerns and geopolitical rivalries drive governments to impose stringent legislative controls over global technological trade.",
+  "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+  "source": "The Guardian",
+  "added": "2026-12-22T03:29:11.148Z"
+ },
+ {
+  "id": "hong-kong-and-indonesia-launch-direct-lo",
+  "t": "Hong Kong and Indonesia launch direct local currency settlement framework bypassing US dollar",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "eco",
+   "glo"
+  ],
+  "s": "The Hong Kong Monetary Authority and Bank Indonesia launched a financial framework allowing partner commercial banks to directly convert and settle trade transactions using the Chinese offshore yuan and Indonesian rupiah. By establishing mechanisms for bilateral liquidity and currency clearance, the initiative aims to reduce conversion costs and settlement friction for cross-border commercial ventures. The agreement reflects a broader regional trend across Asia to diminish structural reliance on the United States dollar for international trade.",
+  "u": "Demonstrates how developing and emerging economies are actively pursuing de-dollarisation strategies to mitigate foreign exchange risks and establish financial autonomy.",
+  "link": "https://www.scmp.com/business/banking-finance/article/3378870/hong-kong-and-indonesia-bypass-us-dollar-direct-yuan-rupiah-trade-settlement",
+  "source": "South China Morning Post",
+  "added": "2026-12-22T03:29:11.148Z"
  }
 ]

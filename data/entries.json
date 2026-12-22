@@ -9202,5 +9202,69 @@
   "link": "https://www.scmp.com/business/banking-finance/article/3378870/hong-kong-and-indonesia-bypass-us-dollar-direct-yuan-rupiah-trade-settlement",
   "source": "South China Morning Post",
   "added": "2026-12-22T03:29:11.148Z"
+ },
+ {
+  "id": "singapore-requires-healthcare-providers-",
+  "t": "Singapore requires healthcare providers to stop using identity numbers for authentication",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "pol",
+   "sci",
+   "hea"
+  ],
+  "s": "Singapore announced that healthcare providers will no longer be permitted to use National Registration Identity Card (NRIC) numbers alone to authenticate patient identity starting 1 January 2027. While NRIC numbers can still be used to locate records, providers must require physical or digital NRIC verification, Singpass logins, or one-time passwords for authentication. The policy aims to protect personal data from identity fraud, though critics note the additional steps increase administrative friction for elderly patients and busy clinics.",
+  "u": "Demonstrates how state regulations must adapt to safeguard personal privacy when unique identity markers become vulnerable to digital exploitation.",
+  "link": "https://www.straitstimes.com/singapore/healthcare-providers-to-stop-using-nric-numbers-as-proof-of-identity-from-jan-1",
+  "source": "The Straits Times",
+  "added": "2026-12-22T17:39:02.291Z"
+ },
+ {
+  "id": "singapore-increases-carbon-emission-esti",
+  "t": "Singapore increases carbon emission estimates through 2035 citing international headwinds",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "env",
+   "eco",
+   "glo"
+  ],
+  "s": "In a report to the United Nations, Singapore revised its carbon emission trajectory, forecasting peak emissions of nearly 72 million tonnes in 2035. This updates a 2024 forecast that projected emissions would peak at 64 million tonnes in 2028 before declining. The government attributed the delay to global headwinds that disrupted key decarbonisation initiatives, including cross-border electricity imports and regional carbon storage projects. To meet its 2030 and 2035 Paris Agreement targets, Singapore plans to rely heavily on international carbon credits.",
+  "u": "Illustrates how resource-constrained nations face structural barriers in executing domestic green transitions without international infrastructure cooperation.",
+  "link": "https://www.straitstimes.com/singapore/environment/spore-emissions-to-continue-climbing-past-2028-target-due-to-global-headwinds-for-climate-action",
+  "source": "The Straits Times",
+  "added": "2026-12-22T17:39:02.291Z"
+ },
+ {
+  "id": "china-passes-regulation-banning-short-vi",
+  "t": "China passes regulation banning short videos using artificial intelligence digital personas",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "med",
+   "sci",
+   "pol"
+  ],
+  "s": "The Cyberspace Administration of China launched a enforcement campaign against online short-video platforms, resulting in the removal of over 300,000 videos and penalties for more than 64,000 accounts. The crackdown targeted creators using artificial intelligence to generate realistic digital avatars that portrayed fabricated poverty, tragic backstories, or fake professional credentials to manipulate viewer emotions and sell products. Regulators mandated that internet platforms strengthen content oversight and technological verification of digital humans.",
+  "u": "Shows how governments are compelled to enact aggressive regulatory measures to counter the unethical exploitation of synthetic media in consumer markets.",
+  "link": "https://www.straitstimes.com/asia/east-asia/china-removes-300000-short-videos-in-crackdown-on-ai-misuse",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-22T17:39:02.291Z"
+ },
+ {
+  "id": "singapore-instituted-the-housing-and-dev",
+  "t": "Singapore instituted the Housing and Development Board flat ethnic quota scheme",
+  "y": 1989,
+  "r": "sg",
+  "c": [
+   "pol",
+   "soc",
+   "eth"
+  ],
+  "s": "In 1989, Singapore introduced the Ethnic Integration Policy (EIP) to set demographically proportionate limits on the percentage of each ethnic group allowed within Housing and Development Board (HDB) blocks and neighbourhoods. The policy was designed to prevent the formation of racial enclaves and force social integration across public housing, where over 80% of citizens reside. While successful in fostering daily interethnic contact, the policy introduced market distortions by restricting the pool of prospective buyers for minority homeowners, occasionally lowering their resale values.",
+  "u": "Demonstrates that state-enforced social engineering can successfully promote social cohesion at the expense of individual market freedom.",
+  "link": null,
+  "source": null,
+  "added": "2026-12-22T17:39:02.291Z"
  }
 ]

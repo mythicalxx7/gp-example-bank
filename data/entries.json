@@ -9266,5 +9266,67 @@
   "link": null,
   "source": null,
   "added": "2026-12-22T17:39:02.291Z"
+ },
+ {
+  "id": "singapore-raises-national-cyber-threat-a",
+  "t": "Singapore raises national cyber threat alert level over artificial intelligence-driven cyberattacks",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "sci",
+   "med",
+   "pol"
+  ],
+  "s": "On 21 December 2026, the Cyber Security Agency of Singapore raised the National Cyber Threat Alert Level to a heightened state in response to a surge in sophisticated cyberattacks accelerated by artificial intelligence. The Commissioner of Cybersecurity urged all organisation leaders to review their cyberdefences immediately rather than waiting for scheduled audits, while the Personal Data Protection Commission warned it would step up enforcement against entities failing to secure personal data. Concurrently, European food supply cold-chains and Canadian financial infrastructure suffered severe disruptions from automated cyber incidents, prompting foreign governments to advise citizens to hold cash and emergency supplies.",
+  "u": "Demonstrates how artificial intelligence escalates cybersecurity threats from localized technical glitches to systemic national security risks requiring aggressive state regulation and corporate accountability.",
+  "link": "https://www.straitstimes.com/singapore/csa-tells-singapore-leaders-to-shore-up-cyberdefences-now-as-it-raises-alert-threat-level",
+  "source": "The Straits Times",
+  "added": "2026-12-23T17:30:59.571Z"
+ },
+ {
+  "id": "singapore-public-sector-expects-to-miss-",
+  "t": "Singapore public sector expects to miss its 2025 carbon emissions peaking milestone",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "env",
+   "pol"
+  ],
+  "s": "According to the annual GreenGov.SG report released by the Ministry of Sustainability and the Environment on 23 December 2026, Singapore's public sector is unlikely to achieve its initial target of peaking planet-warming emissions around 2025. The government cited necessary expansions in public infrastructure and services, alongside global supply chain headwinds that delayed cross-border carbon capture and low-carbon electricity imports. Consequently, public sector emissions are projected to continue rising over the near term while the state reviews its decarbonisation trajectory.",
+  "u": "Illustrates the fundamental tension between expanding essential public infrastructure and achieving strict climate targets, highlighting how global supply disruptions can impede domestic sustainability goals.",
+  "link": "https://www.straitstimes.com/singapore/environment/spore-public-sector-unlikely-to-meet-2025-climate-target-due-to-growth-in-services-infrastructure",
+  "source": "The Straits Times",
+  "added": "2026-12-23T17:30:59.571Z"
+ },
+ {
+  "id": "tan-tock-seng-hospital-performs-singapor",
+  "t": "Tan Tock Seng Hospital performs Singapore's first robotic keyhole bladder enlargement surgery",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "sci",
+   "hea"
+  ],
+  "s": "In 2026, surgeons at Singapore's Tan Tock Seng Hospital successfully conducted the nation's first robotic-assisted keyhole bladder reconstruction using the da Vinci Surgical System. The procedure enlarged a patient's severely contracted bladder—damaged by spina bifida—from 150ml to over 600ml using a portion of the patient's bowel. The minimally invasive technique eliminated the need for long-term urinary catheters, offering an alternative to traditional, highly invasive open surgeries for complex urological conditions.",
+  "u": "Shows how advanced surgical robotics can expand the boundaries of treatment for chronic congenital conditions, significantly improving patients' quality of life.",
+  "link": "https://www.straitstimes.com/singapore/health/ttsh-delivers-new-hope-with-singapores-first-robotic-keyhole-bladder-enlargement",
+  "source": "The Straits Times",
+  "added": "2026-12-23T17:30:59.571Z"
+ },
+ {
+  "id": "chinese-regulatory-bodies-ban-hundreds-o",
+  "t": "Chinese regulatory bodies ban hundreds of thousands of microdramas over low quality",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "med",
+   "pol",
+   "art"
+  ],
+  "s": "In 2026, China's National Radio and Television Administration launched a major regulatory crackdown on the rapidly growing, multibillion-dollar microdrama industry, removing 195,000 serialized short videos deemed vulgar or harmful and scrubbing 280,000 repetitive titles. Regulators targeted popular tropes such as domineering billionaire romances, time-travel, and intense revenge plots to curb excessive commercialism and raise creative standards. The crackdown reflects ongoing state intervention to align popular digital entertainment with official moral and cultural guidelines.",
+  "u": "Illustrates how state censorship and regulatory oversight can intervene in lucrative digital media markets to suppress sensationalist commercial content in favour of state-sanctioned cultural standards.",
+  "link": "https://www.straitstimes.com/asia/east-asia/fewer-bossy-ceo-romances-less-revenge-can-chinas-microdramas-still-keep-viewers-hooked",
+  "source": "The Straits Times",
+  "added": "2026-12-23T17:30:59.571Z"
  }
 ]

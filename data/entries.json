@@ -9360,5 +9360,69 @@
   "link": "https://www.straitstimes.com/singapore/environment/after-changes-to-haze-law-spores-probe-into-firms-will-be-keenly-watched",
   "source": "The Straits Times",
   "added": "2026-12-24T02:54:47.986Z"
+ },
+ {
+  "id": "singapore-court-sentences-first-national",
+  "t": "Singapore court sentences first national serviceman under Penal Code for fighting in Ukraine",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "eth",
+   "pol",
+   "glo"
+  ],
+  "s": "A 24-year-old Singaporean national serviceman was sentenced to three years and six months in prison after becoming the first person charged under Section 125 of the Penal Code, which prohibits citizens from waging war against foreign states at peace with Singapore. The accused had signed a contract with the Ukrainian Armed Forces in 2022 to serve as a combat medic before returning to Singapore in 2025. The Ministry of Home Affairs noted that standard criminal prosecution was pursued instead of preventive detention under the Internal Security Act because he was assessed not to pose an immediate threat to domestic national security.",
+  "u": "Illustrates how governments use statutory criminal law to maintain geopolitical neutrality and prevent foreign conflict entanglements without resorting to extraordinary executive security powers.",
+  "link": "https://www.straitstimes.com/singapore/courts-crime/sporean-jailed-for-fighting-in-russia-ukraine-war-first-to-be-charged-under-section-125-of-penal",
+  "source": "The Straits Times",
+  "added": "2026-12-25T02:45:37.361Z"
+ },
+ {
+  "id": "malaysia-mandates-age-verification-on-ma",
+  "t": "Malaysia mandates age verification on major social media platforms starting 2027",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "med",
+   "pol",
+   "soc"
+  ],
+  "s": "Malaysia's Communications Ministry and tech giants Google, Meta, and TikTok announced a joint timeline to enforce a minimum age requirement of 16 for account ownership starting 1 January 2027 under the Online Safety Act 2025. The policy requires platforms to deploy Multi-Layered Age Verification mechanisms covering both new registrants and existing accounts on YouTube, Facebook, Instagram, and TikTok by March 2027.",
+  "u": "Shows how state regulators are imposing structural age restrictions on digital platforms to safeguard minors, shifting the burden of child protection from parents to technology conglomerates.",
+  "link": "https://www.straitstimes.com/asia/se-asia/youtube-facebook-instagram-tiktok-to-roll-out-age-verification-in-malaysia-from-2027",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-25T02:45:37.361Z"
+ },
+ {
+  "id": "japan-launches-background-check-system-t",
+  "t": "Japan launches background check system to prevent sex offenders from working with children",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "pol",
+   "soc",
+   "eth"
+  ],
+  "s": "On 25 December 2026, Japan's Children and Families Agency launched a national screening framework requiring schools and daycares to verify whether job applicants have past sexual offense convictions. Modelled after the United Kingdom's Disclosure and Barring Service, the program mandates employer interventions, such as role reassignments, if prior offenses are uncovered. Although initial checks are conducted manually via paper records due to IT security delays, full-scale digital integration for existing staff is slated for 2028.",
+  "u": "Highlights administrative efforts to institutionalise child safety through centralized background checks while balance operational delays against systemic child protection reforms.",
+  "link": "https://www.straitstimes.com/asia/east-asia/japan-launches-programme-requiring-sex-offence-check-on-school-employees",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-25T02:45:37.361Z"
+ },
+ {
+  "id": "dutch-court-orders-immediate-ban-on-sale",
+  "t": "Dutch court orders immediate ban on sales of Meta smart glasses over privacy concerns",
+  "y": 2026,
+  "r": "world",
+  "c": [
+   "eth",
+   "sci",
+   "med"
+  ],
+  "s": "A court in the Netherlands ordered an immediate halt to the domestic sale of Meta's smart glasses on 24 December 2026, ruling that built-in video recording features enable covert, large-scale privacy violations. The court concluded that camera-integrated wearable tech prevents individuals from moving freely in public space without fear of surveillance. Meta announced plans to appeal the interim ruling, contesting the legal assessment of its built-in recording indicators.",
+  "u": "Demonstrates the growing conflict between emerging wearable tech innovations and fundamental constitutional rights to individual privacy in public spaces.",
+  "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+  "source": "The Guardian",
+  "added": "2026-12-25T02:45:37.361Z"
  }
 ]

@@ -9487,5 +9487,85 @@
   "link": null,
   "source": null,
   "added": "2026-12-26T16:36:14.959Z"
+ },
+ {
+  "id": "recent-data-breaches-in-singapore-involv",
+  "t": "Recent data breaches in Singapore involved overseas actors using AI agentic offensive frameworks",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "sci",
+   "med",
+   "eth"
+  ],
+  "s": "On 27 December 2026, the Singapore Police Force and Cyber Security Agency revealed that recent cyberattacks against local organisations involved overseas threat actors deploying AI-enabled tools, including agentic offensive frameworks such as Artex. These autonomous software tools integrate AI models with security software to automatically scan for, exploit, and penetrate system vulnerabilities. The announcement followed a series of major local data breaches, including cyberattacks affecting 1.7 million Changi Airport Group passengers and 1.1 million NHG Health records.",
+  "u": "Demonstrates how artificial intelligence escalates cybersecurity threats by lowering the barrier to entry and automating sophisticated, large-scale cyberattacks against national infrastructure.",
+  "link": "https://www.straitstimes.com/singapore/recent-data-breaches-involved-use-of-ai-agentic-offensive-frameworks-such-as-artex-police-csa",
+  "source": "The Straits Times",
+  "added": "2026-12-27T17:06:59.641Z"
+ },
+ {
+  "id": "india-data-centre-expansion-faces-infras",
+  "t": "India data centre expansion faces infrastructure constraints and growing local resource competition",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "sci",
+   "env",
+   "eco"
+  ],
+  "s": "Following more than $200 billion in AI data centre investment announcements in 2026, Indian government officials and economic advisers began urging state authorities to weigh the long-term resource costs of hosting computing facilities. While tech firms sought international alternatives to circumvent energy and environmental bottlenecks in Western nations, Indian policymakers warned of emerging domestic grid strain, low employment returns, and rising community resistance. States were advised to diversify their economic investments rather than prioritising energy-intensive digital infrastructure.",
+  "u": "Illustrates that expanding digital and artificial intelligence infrastructure creates heavy environmental and resource trade-offs that can conflict with local sustainability and social economic needs.",
+  "link": "https://www.straitstimes.com/asia/south-asia/indias-ai-data-centre-boom-hits-a-crossroads-as-officials-urge-states-to-weigh-costs",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-27T17:06:59.641Z"
+ },
+ {
+  "id": "hackers-use-artificial-intelligence-tool",
+  "t": "Hackers use artificial intelligence tools to breach settlement accounts at 50 Chinese payment firms",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "sci",
+   "eco",
+   "eth"
+  ],
+  "s": "In December 2026, hackers leveraging artificial intelligence tools breached internal management systems and direct bank-enterprise settlement links across more than 50 third-party payment companies in mainland China. The attackers altered software codes to issue automated fund transfer orders to banks, causing individual firm losses in the millions of yuan. Financial regulators issued urgent cybersecurity warnings to institutions, marking the first recorded major wave of AI-assisted financial infrastructure breaches in China.",
+  "u": "Shows how the rapid adoption of artificial intelligence in financial systems creates novel vulnerabilities that threaten systemic economic stability.",
+  "link": "https://www.straitstimes.com/asia/east-asia/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-27T17:06:59.641Z"
+ },
+ {
+  "id": "indian-state-censor-forces-commercial-fi",
+  "t": "Indian state censor forces commercial film to remove explicit references to China border dispute",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "pol",
+   "glo",
+   "art"
+  ],
+  "s": "In December 2026, the Bollywood feature film 'Maatrubhumi: May War Rest In Peace' was released after undergoing extensive reshoots and censorship changes imposed under government pressure. Originally titled 'Battle Of Galwan' and depicting the 2020 fatal military border clash between Indian and Chinese troops, the film was forced to remove all explicit mentions of China, replace Chinese national flags with generic red banners, and shift its setting to a fictionalised border sector. The editorial interventions reflected New Delhi's foreign policy initiative to rebuild diplomatic and economic ties with Beijing following the resumption of high-level border talks.",
+  "u": "Illustrates how governments use state censorship of popular culture and arts as a diplomatic tool to manage geopolitical relations and public sentiment.",
+  "link": "https://www.straitstimes.com/asia/south-asia/from-anti-china-to-anti-war-a-bollywood-film-caught-in-india-china-geopolitical-complexity",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-27T17:06:59.641Z"
+ },
+ {
+  "id": "united-states-returns-2-300-year-old-zid",
+  "t": "United States returns 2,300-year-old Zidanku Silk Manuscripts to China after eight decades",
+  "y": 2026,
+  "r": "world",
+  "c": [
+   "art",
+   "glo",
+   "eth"
+  ],
+  "s": "In November 2026, the Arthur M. Sackler Foundation in New York returned Volume I of the 2,300-year-old Zidanku Silk Manuscript to China's National Cultural Heritage Administration. Stolen by grave robbers in Hunan in 1942 and smuggled to the US in 1946, the documents are the earliest Chinese silk texts ever discovered and date to the Warring States Period. The return of the final volume marked the end of an 80-year effort by Chinese authorities to repatriate the ancient cultural relics from foreign collections.",
+  "u": "Serves as evidence of modern diplomatic and legal efforts to achieve cultural restitution and reverse historical looting of national heritage.",
+  "link": "https://www.straitstimes.com/asia/east-asia/us-returns-2300-year-old-silk-manuscript-volume-to-china",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-27T17:06:59.641Z"
  }
 ]

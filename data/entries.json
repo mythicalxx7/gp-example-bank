@@ -9614,5 +9614,53 @@
   "link": "https://www.scmp.com/week-asia/politics/article/3379567/resurgent-hardliners-inside-indonesias-recognition-successor-banned-islamist-group",
   "source": "South China Morning Post",
   "added": "2026-12-29T04:23:59.302Z"
+ },
+ {
+  "id": "south-korea-halts-all-foreign-adoptions-",
+  "t": "South Korea halts all foreign adoptions for the first time in decades",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "soc",
+   "pol",
+   "eth"
+  ],
+  "s": "South Korea recorded zero international adoptions for the first time in modern history, completing a planned phase-out of overseas placements. The government initiated the policy shift following decades of reports detailing widespread document falsification, illegal child-trafficking networks, and improper family separations. Opponents of the ban argue that South Korea's domestic adoption infrastructure and social safety nets remain insufficient to care for abandoned or special-needs children.",
+  "u": "Demonstrates how governments are forced to confront unethical historical policies even if the domestic alternatives are not yet fully prepared to fill the gap.",
+  "link": "https://www.straitstimes.com/asia/east-asia/for-the-first-time-in-decades-south-koreas-foreign-adoptions-are-at-zero",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-29T18:15:12.045Z"
+ },
+ {
+  "id": "action-for-aids-singapore-suffers-data-b",
+  "t": "Action for AIDS Singapore suffers data breach exposing patient sexual histories online",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "hea",
+   "med",
+   "eth"
+  ],
+  "s": "Singapore non-profit organisation Action for AIDS reported a cybersecurity breach where hackers accessed confidential medical data, including HIV test results and personal sexual histories. The stolen database was subsequently listed for sale on dark web forums for US$2,000. While non-profit organisations collect highly sensitive personal data to provide public health services, cybersecurity experts highlight that low-budget charities often lack the financial resources to maintain enterprise-grade data encryption.",
+  "u": "Shows that sensitive public health initiatives relying on community trust are vulnerable to devastating reputational and ethical damage through inadequate cybersecurity.",
+  "link": "https://www.straitstimes.com/singapore/action-for-aids-singapore-warns-of-data-breach-test-results-sexual-history-offered-for-sale-online",
+  "source": "The Straits Times",
+  "added": "2026-12-29T18:15:12.045Z"
+ },
+ {
+  "id": "mongolia-enthrones-an-eleven-year-old-bo",
+  "t": "Mongolia enthrones an eleven-year-old boy as its top Buddhist spiritual leader",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "rel",
+   "pol",
+   "glo"
+  ],
+  "s": "Mongolia formally enthroned a US-born eleven-year-old boy as the 10th Jebtsundamba Khutughtu, the supreme spiritual head of Mongolian Tibetan Buddhism. The succession process was endorsed by the Dalai Lama in 2023 but drew sharp opposition from Beijing, which maintains that high reincarnations must be approved by the Chinese government. Mongolia faces diplomatic pressure from China, its largest trading partner, while attempting to preserve its religious sovereignty and traditional lineage.",
+  "u": "Exemplifies how traditional religious succession practices can become proxy battlegrounds for geopolitical influence between small nations and regional powers.",
+  "link": "https://www.straitstimes.com/asia/mongolia-enthrones-11-year-old-boy-as-buddhist-spiritual-leader",
+  "source": "The Straits Times (Asia)",
+  "added": "2026-12-29T18:15:12.045Z"
  }
 ]

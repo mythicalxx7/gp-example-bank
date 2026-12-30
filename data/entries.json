@@ -9662,5 +9662,69 @@
   "link": "https://www.straitstimes.com/asia/mongolia-enthrones-11-year-old-boy-as-buddhist-spiritual-leader",
   "source": "The Straits Times (Asia)",
   "added": "2026-12-29T18:15:12.045Z"
+ },
+ {
+  "id": "google-suffers-first-reported-theft-of-c",
+  "t": "Google suffers first reported theft of commercial AI model source code",
+  "y": 2026,
+  "r": "world",
+  "c": [
+   "sci",
+   "eth",
+   "med"
+  ],
+  "s": "Google confirmed that a cyber intruder breached a cloud testing environment using compromised employee credentials and stole the source code for two of its proprietary artificial intelligence models, Gemini 4 Hydrogen and Gemini 4 Carbon. Cybersecurity experts described the incident as the first publicly disclosed theft of frontier AI model architecture from a major Silicon Valley technology firm. The breach highlights growing vulnerabilities in private tech infrastructure even as foundational AI IP becomes a primary target for corporate espionage and state-sponsored hackers.",
+  "u": "Demonstrates that corporate intellectual property in advanced artificial intelligence is increasingly vulnerable to sophisticated cyber espionage despite state-of-the-art security measures.",
+  "link": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
+  "source": "South China Morning Post",
+  "added": "2026-12-30T02:59:44.004Z"
+ },
+ {
+  "id": "south-korea-records-zero-international-a",
+  "t": "South Korea records zero international adoptions for first time",
+  "y": 2026,
+  "r": "asia",
+  "c": [
+   "soc",
+   "eth",
+   "pol"
+  ],
+  "s": "South Korea recorded zero foreign adoptions in 2026, marking the first time in decades that the nation sent no native children abroad for adoption. The milestone comes ahead of a formal government pledge to end all overseas adoption placements by 2029 following years of investigations into historical fraud, falsified birth records and forced parental separations. Critics note that the domestic child welfare system still faces shortfalls in local foster capacity and cultural resistance to non-familial domestic adoption.",
+  "u": "Illustrates how governments are moving to end historic cross-border adoption practices to address past administrative abuses and assert national child-welfare sovereignty.",
+  "link": "https://www.straitstimes.com/asia/east-asia/for-the-first-time-in-decades-south-koreas-foreign-adoptions-are-at-zero",
+  "source": "The Straits Times",
+  "added": "2026-12-30T02:59:44.004Z"
+ },
+ {
+  "id": "data-breach-compromises-records-of-nearl",
+  "t": "Data breach compromises records of nearly 500,000 Singapore Pools customers",
+  "y": 2026,
+  "r": "sg",
+  "c": [
+   "sci",
+   "eth",
+   "pol"
+  ],
+  "s": "State-backed betting operator Singapore Pools suffered a cybersecurity breach compromising the personal data of approximately 494,000 registered users. Unauthorised access was detected in a third-party identity verification system, leaking full names, national identification numbers, birth dates, residential addresses and nationalities. The event joins a string of major data security incidents affecting public and state-regulated entities in Singapore, raising questions about third-party vendor oversight.",
+  "u": "Shows that even heavily regulated state-sanctioned monopolies struggle to secure sensitive citizen data against evolving cyber threats.",
+  "link": "https://www.straitstimes.com/singapore/singapore-pools-becomes-latest-victim-of-data-breach-almost-500k-customers-data-compromised",
+  "source": "The Straits Times",
+  "added": "2026-12-30T02:59:44.004Z"
+ },
+ {
+  "id": "us-congress-mandates-strict-export-licen",
+  "t": "US Congress mandates strict export licensing on advanced AI chips to Hong Kong",
+  "y": 2026,
+  "r": "world",
+  "c": [
+   "pol",
+   "glo",
+   "sci"
+  ],
+  "s": "The US Congress passed the Export Controls Modernisation Act of 2026, explicitly naming Hong Kong and Macau alongside mainland China in new regulatory machinery governing advanced artificial intelligence hardware. The legislation enforces mandatory notification, licensing and end-user verification protocols to prevent regional trans-shipment of high-performance semiconductor graphics processors. Industry analysts warned the statutory restrictions could accelerate technology decoupling and hamper Hong Kong's ambition to serve as a regional quantitative finance hub.",
+  "u": "Proves that geopolitical technology rivalries increasingly erode the regulatory exemptions traditionally granted to special economic zones.",
+  "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379561/hong-kongs-legal-system-best-response-us-chip-curbs",
+  "source": "South China Morning Post",
+  "added": "2026-12-30T02:59:44.004Z"
  }
 ]

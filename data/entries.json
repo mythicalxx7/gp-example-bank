@@ -9774,5 +9774,68 @@
   "link": "https://www.scmp.com/news/world/united-states-canada/article/3379862/trump-signs-bill-making-1921-tulsa-race-massacre-site-oklahoma-national-monument",
   "source": "South China Morning Post",
   "added": "2026-12-30T17:55:32.441Z"
+ },
+ {
+  "id": "united-states-enacts-federal-law-banning",
+  "t": "United States enacts federal law banning Chinese vehicle sales through 2042",
+  "y": 2026,
+  "r": "world",
+  "c": [
+   "glo",
+   "eco",
+   "pol"
+  ],
+  "s": "US President Donald Trump signed legislation prohibiting the domestic sale of Chinese-made passenger vehicles and automotive components until at least 2042. Lawmakers cited national security vulnerabilities and threats to domestic manufacturing jobs from heavily subsidized foreign electric vehicles. The move effectively shuts Chinese automakers out of the American consumer market for a generation, prompting retaliatory warnings from Beijing.",
+  "u": "Demonstrates how governments use national security concerns to justify aggressive protectionist trade policies against economic rivals.",
+  "link": "https://www.channelnewsasia.com/world/trump-signs-legislation-ban-chinese-cars-least-2042-6744106",
+  "source": "CNA Asia",
+  "added": "2027-01-01T18:26:18.682Z"
+ },
+ {
+  "id": "united-kingdom-bans-tobacco-sales-for-an",
+  "t": "United Kingdom bans tobacco sales for anyone born on or after 2009",
+  "y": 2027,
+  "r": "world",
+  "c": [
+   "hea",
+   "pol",
+   "eth"
+  ],
+  "s": "A broad ban entered into force across the UK making it illegal to sell cigarettes and tobacco products to anyone born on or after 1 January 2009. The generational prohibition incrementally raises the legal smoking age every year to phase out commercial tobacco use entirely. Critics argue the law creates paternalistic state overreach and enforcement challenges, while public health advocates view it as a landmark structural intervention.",
+  "u": "Illustrates the rise of state paternalism in public health policy through generational legislation that permanently curtails individual consumer choices.",
+  "link": "https://www.scmp.com/news/world/europe/article/3380019/beginning-end-smoking-uks-new-cigarette-ban-takes-effect",
+  "source": "South China Morning Post",
+  "added": "2027-01-01T18:26:18.682Z"
+ },
+ {
+  "id": "california-supreme-court-blocks-governor",
+  "t": "California Supreme Court blocks governor attempt to commute all state death sentences",
+  "y": 2026,
+  "r": "world",
+  "c": [
+   "eth",
+   "pol"
+  ],
+  "s": "The California Supreme Court rejected Governor Gavin Newsom's blanket executive request to commute hundreds of capital punishment sentences across the state to life imprisonment without parole. The judicial denial checks executive overreach, requiring individual legal reviews for capital clemency rather than broad executive decrees. California maintains hundreds of death row inmates despite an executive moratorium on executions imposed in 2019.",
+  "u": "Highlights judicial mechanisms checking executive authority when state leaders attempt sweeping judicial overhauls of capital punishment.",
+  "link": "https://www.scmp.com/news/world/united-states-canada/article/3380021/california-top-court-rejects-newsom-bid-commute-hundreds-death-sentences",
+  "source": "South China Morning Post",
+  "added": "2027-01-01T18:26:18.682Z"
+ },
+ {
+  "id": "singapore-institutes-the-central-provide",
+  "t": "Singapore institutes the Central Provident Fund compulsory social security savings scheme",
+  "y": 1955,
+  "r": "sg",
+  "c": [
+   "eco",
+   "soc",
+   "pol"
+  ],
+  "s": "Singapore established the Central Provident Fund (CPF), a mandatory social security savings scheme funded by contributions from both employers and employees. Originally created to fund retirement income, the scheme was systematically expanded over decades to cover public housing purchases, healthcare expenses via MediSave, and approved investments. While it achieved high homeownership rates and self-funded welfare, critics note it reduces disposable wage income and creates retirement shortfalls for low-wage workers.",
+  "u": "Shows how state-mandated social savings schemes can achieve broad financial self-reliance while minimizing direct government welfare expenditures.",
+  "link": null,
+  "source": null,
+  "added": "2027-01-01T18:26:18.682Z"
  }
 ]

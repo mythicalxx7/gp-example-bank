@@ -9837,5 +9837,52 @@
   "link": null,
   "source": null,
   "added": "2027-01-01T18:26:18.682Z"
+ },
+ {
+  "id": "singapore-raises-school-bus-fuel-surchar",
+  "t": "Singapore raises school bus fuel surcharge cap to nineteen percent",
+  "y": 2027,
+  "r": "sg",
+  "c": [
+   "eco",
+   "edu",
+   "pol"
+  ],
+  "s": "In January 2027, Singapore's Ministry of Education introduced a new school bus fare mechanism pegged directly to commercial diesel prices, raising the maximum fuel surcharge operators can pass on to parents from 12% to 19%. The policy initially applied to about 50 primary schools, allowing private bus contractors to adjust fares quarterly based on fuel cost fluctuations. While the move aimed to prevent bus operators from quitting unprofitable routes, it raised concern over the rising cost of public education for lower-middle-income families.",
+  "u": "Demonstrates how governments balance market viability for essential public services against keeping basic education costs affordable for citizens.",
+  "link": "https://www.straitstimes.com/singapore/parenting-education/moe-introduces-new-school-bus-fare-system-pegged-to-diesel-prices-raises-fuel-surcharge-cap-to-19",
+  "source": "The Straits Times",
+  "added": "2027-01-02T02:55:29.492Z"
+ },
+ {
+  "id": "singapore-projects-rising-energy-sector-",
+  "t": "Singapore projects rising energy sector carbon emissions through 2035",
+  "y": 2027,
+  "r": "sg",
+  "c": [
+   "env",
+   "eco",
+   "pol"
+  ],
+  "s": "The Energy Market Authority of Singapore revised its carbon emission forecasts, projecting sustained growth in energy sector emissions through 2035 due to rapid expansion in energy-intensive data centres and advanced manufacturing. The authority also revealed that only 1 gigawatt of planned low-carbon electricity imports would materialise by 2035, down from earlier expectations. The admission underlines the tension between Singapore's target of reaching net-zero emissions by 2050 and its economic strategy of hosting high-tech, power-hungry digital infrastructure.",
+  "u": "Shows how national industrial strategies and digital economic growth can undermine a country's short-to-medium-term climate commitments.",
+  "link": "https://www.straitstimes.com/singapore/environment/higher-projection-of-spores-energy-emissions-due-to-data-centre-advanced-manufacturing-growth-ema",
+  "source": "The Straits Times",
+  "added": "2027-01-02T02:55:29.492Z"
+ },
+ {
+  "id": "india-records-its-hottest-year-in-2026",
+  "t": "India records its hottest year in 2026",
+  "y": 2027,
+  "r": "asia",
+  "c": [
+   "env",
+   "hea"
+  ],
+  "s": "The India Meteorological Department reported that 2026 was the hottest calendar year in the nation's recorded weather history. According to official data released in early 2027, five of India's warmest years on record have occurred within the last two decades, breaking the previous temperature peak set in 2024. The sustained rise in temperatures has worsened agricultural losses and escalated public health risks across the country's vulnerable agrarian sectors.",
+  "u": "Serves as empirical evidence of accelerating global warming and its compounding impact on human health and agricultural sustainability in the Global South.",
+  "link": "https://www.channelnewsasia.com/asia/india-weather-2026-hottest-year-met-6745811",
+  "source": "CNA Asia",
+  "added": "2027-01-02T02:55:29.492Z"
  }
 ]
